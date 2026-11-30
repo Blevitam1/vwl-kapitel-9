@@ -1,0 +1,31 @@
+{
+  "name": "VWL Kapitel 9 · Marktwirtschaft und Staat",
+  "short_name": "VWL Kap. 9",
+  "description": "Geführter Lernpfad zu Kapitel 9: Marktwirtschaft und Staat (BMS Winterthur)",
+  "lang": "de-CH",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F4EF",
+  "theme_color": "#F6F4EF",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
